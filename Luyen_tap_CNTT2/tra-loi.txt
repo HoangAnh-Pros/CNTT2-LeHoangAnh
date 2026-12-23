@@ -1,0 +1,15 @@
+Họ tên : Lê Hoàng Anh
+Mã sinh viên
+Lớp: CNTT2
+Mã đề A
+
+Câu 1
+- Dòng lệnh của bài : <link rel="stylesheet" href="style.css">
+--> sửa lại : <link rel="stylesheet" href="css/style.css">
+--> Trang có chữ nhưng mất màu vì link style.css chưa đúng, nếu chỉ sửa màu trên Elements rồi tải lại màu sẽ không còn
+--> Em sửa lại link và sửa màu trực tiếp trên server (file css)
+Câu 2
+- check box chưa hiện vì chưa có option để chọn
+Câu 3
+- A có màu teal còn Bcos màu purple vì theo thứ tự ưu tiên từ trên xuống và nó set màu theo các thẻ riêng
+- Để đổi sang màu navy có thể thay phần color thành navy hoặc ghi đè lên

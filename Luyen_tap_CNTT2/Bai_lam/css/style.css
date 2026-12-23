@@ -1,0 +1,27 @@
+html {
+    font-family: Arial, sans-serif;
+    color: #183047;
+}
+h1 {
+    font-size: 28px;
+    color: #075e54;
+}
+h2 {
+    font-size: 20px;
+    color: #075e54
+}
+strong {
+    color: #b33a20;
+}
+table{
+    border: 1px, solid, #a6b8c3
+    Padding 6px;
+    margin: 10;
+
+}
+button {
+    background-color: #075e54;
+    color: #f0f0f0;
+    padding: 8px;
+ 
+}
